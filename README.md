@@ -25,6 +25,7 @@ Open `http://127.0.0.1:8080/` and press Enter or click to start. Follow the six 
 3. Build Stone Walls and Spike Traps before dusk.
 4. Keep the fire lit and stay within its light after dark.
 5. Eat Berry Stew when hunger drops to restore hunger and health.
+6. Watch the arrows at the screen edge after dark: they point at incoming threats before the threats reach your firelight.
 
 ## Threats after dark
 
